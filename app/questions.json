@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "question": "Walk me through a moment when you had to make a big operational decision with incomplete information. What did you do — and what did you learn?",
+    "tip": "COOs live in ambiguity. Show that you can move decisively AND reflect honestly. The learning matters as much as the decision.",
+    "category": "leadership"
+  },
+  {
+    "id": 2,
+    "question": "The travel industry got turned upside down during COVID. How did you adapt — or how would you lead a team through a disruption that dramatic?",
+    "tip": "This is your resilience story. Focus on what you protected (your team, your culture, your customers) as much as what you cut or changed.",
+    "category": "failure"
+  },
+  {
+    "id": 3,
+    "question": "What does 'operational excellence' actually mean to you — beyond the buzzword?",
+    "tip": "Be specific. Give an example of what it looks like in practice. The best answers are concrete, not theoretical.",
+    "category": "strengths"
+  },
+  {
+    "id": 4,
+    "question": "Tell me about a time you had to align a team around a strategy they didn't initially believe in. How did you bring them along?",
+    "tip": "This is a culture and influence question. Show that you lead with curiosity and respect, not just authority.",
+    "category": "leadership"
+  },
+  {
+    "id": 5,
+    "question": "What drew you to the travel industry specifically — and what keeps you here?",
+    "tip": "Authenticity wins this one. The best answer connects your personal 'why' to the mission of the company you're speaking with.",
+    "category": "motivation"
+  },
+  {
+    "id": 6,
+    "question": "How do you build trust quickly with a CEO or board when you're new to a role?",
+    "tip": "Think about your first 90 days playbook. What do you listen for, measure, and deliver early to earn credibility?",
+    "category": "transition-story"
+  },
+  {
+    "id": 7,
+    "question": "Describe a time you had to sunset a process, product, or team that wasn't working. How did you handle it — especially the human side?",
+    "tip": "Show that you can make hard calls with both clarity and compassion. The human side is what separates great operators from good ones.",
+    "category": "failure"
+  },
+  {
+    "id": 8,
+    "question": "What does a high-performing operations culture look like to you — and how have you built or shaped one?",
+    "tip": "Paint a picture. Name the behaviors, rituals, or norms that made it real. Vague answers lose; vivid ones win.",
+    "category": "culture-fit"
+  },
+  {
+    "id": 9,
+    "question": "What's a skill or area where you've had to work hardest to grow as a leader?",
+    "tip": "Vulnerability + growth = credibility. Pick something real, show the arc, and land on where you are now — not where you started.",
+    "category": "strengths"
+  },
+  {
+    "id": 10,
+    "question": "If you joined this company tomorrow, what would you want to understand in your first 30 days — and why?",
+    "tip": "This shows your operating instincts. Great COOs ask about people, process, and data — in that order. Customize to the company you're talking to.",
+    "category": "transition-story"
+  }
+]
